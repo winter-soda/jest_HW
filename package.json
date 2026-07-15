@@ -1,0 +1,23 @@
+{
+  "name": "jsaqa_3",
+  "version": "1.0.0",
+  "description": "jest test",
+  "keywords": [
+    "jest",
+    "test",
+    "jsaqa"
+  ],
+  "license": "ISC",
+  "author": "omelnikova",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^27.5.1"
+  }
+}
