@@ -15,7 +15,8 @@
     "test": "test"
   },
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "coverage": "jest --collectCoverage"
   },
   "devDependencies": {
     "jest": "^27.5.1"
