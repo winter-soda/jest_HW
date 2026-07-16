@@ -35,3 +35,20 @@ describe("Books names test suit", () => {
     expect(output).toEqual(expected);
   });
 });
+
+describe("Books names test suit", () => {
+  test("should handle identical names correctly", () => {
+    expected(
+      sortByName([
+        "Властелин Колец",
+        "Волшебник изумрудного города",
+        "Гарри Поттер",
+      ]),
+    ).toEqual([
+      "Властелин Колец",
+      "Волшебник изумрудного города",
+      "Гарри Поттер",
+      "Гарри Поттер",
+    ]);
+  });
+});
